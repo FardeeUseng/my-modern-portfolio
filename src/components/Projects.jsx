@@ -1,25 +1,35 @@
 import { TypingAnimation } from "./ui/typing-animation";
 import { TextAnimate } from "./ui/text-animate";
+import personalortfolio from "../assets/thumbnails/personal-portfolio.png";
+import freelancerShowcase from "../assets/thumbnails/freelancer-showcase.png";
+import sassLading from "../assets/thumbnails/sass.png";
+import appLanding from "../assets/thumbnails/app-landing.png";
 
 export default function Projects() {
   const projects = [
     {
-      title: "Project Zenith",
-      description: "A cutting-edge web application for a tech startup.",
-      image:
-        "https://lh3.googleusercontent.com/aida-public/AB6AXuANYOIib63TUQIZP6eBLVN9Ma1w7kpmCcXV8ZJeIJNkjelDQ924svO3I_AO__YgHocH_dz-fBZxTPYEoMhti3xfPuzq005Q3fdgLEAYF-rwouZTevOBDX8pz5q027LRJgPjZx1KMye5G-UjFf7NwpsCvN3Y0b4VdPQQGNRvB75K9rvJLlixcw7wh0qZFBf514iUcWC56cKsUxkrJ0Lb-NnbBBK3oa8O79OQ6uBd8OQFGypDIiFYTMvedspAAFPtDk1EjZzkf41gwfc",
+      title: "Personal Portfolio Landing Template",
+      description: "A modern and elegant landing page designed for showcasing your personal brand, skills, and projects with style.",
+      image: personalortfolio,
+      url: "https://fardeeuseng.github.io/creative-portfolio-templates/personal-portfolio/document",
     },
     {
-      title: "Project Horizon",
-      description: "A mobile app redesign for a fitness brand.",
-      image:
-        "https://lh3.googleusercontent.com/aida-public/AB6AXuBYvKsaJh1XEBOLP6ax-K1ub-BgoN9FKuKuSBmIv8szxnRW5TVmjcHWa9GB1QgXnxeh-TG55Yndva_Wm63qKoRoqD91LomoQPGBhX4AhoVzNLMPyIfkLcAl4JxJ-jns1iDPqhAYowWJhc1RcI0OIITwEjvfwsAnNrqRzZJUBjDSPiT_JeALT_YkR8Gh6FR2QrEzJkvpHp5zsrPPOsEXHLLiGEXeY8zuzJ4qUljNpRuGJuTpQHIbmadVuh7KLLWCJ2TL-RukE84NXp8",
+      title: "Freelancer Showcase Landing Template",
+      description: "A sleek and professional template built for freelancers, developers, and designers to highlight their work and attract clients.",
+      image: freelancerShowcase,
+      url: "https://fardeeuseng.github.io/creative-portfolio-templates/freelancer-showcase/document",
     },
     {
-      title: "Project Nebula",
-      description: "An e-commerce platform for a fashion retailer.",
-      image:
-        "https://lh3.googleusercontent.com/aida-public/AB6AXuB-uqr1Clf0DkrQU5CxqziHdvPb9UvP8BiKZGb8qkZEhi3_qklybX78H7F16nHr4SqLXOUlMl-YrpGWexA5GrydgtglzXk8GjdWdwBh1XoHqDUjToNw368VY12-ka0pmqm8PF2daAhjM8f01WcLMRSRAu1HGf8rtitdBmT_rD2M0aV8OlDDpAcZq4pk9x6Pf-HdLT8gMwIzWU-gM1VsqA6suL875JHIdCIESoxgrK7FNLq23O6wPfU_5KyhoMFhzUKraRH2f8ium_4",
+      title: "SASS Landing Template",
+      description: "A clean and responsive landing page built for SaaS startups to present features, pricing, and benefits effectively.",
+      image: sassLading,
+      url: "https://fardeeuseng.github.io/tech-startup-templates/sass-landing/document",
+    },
+    {
+      title: "App Landing Template",
+      description: "A dynamic and user-friendly template tailored for showcasing mobile or web applications with clarity and impact.",
+      image: appLanding,
+      url: "https://fardeeuseng.github.io/tech-startup-templates/app-landing/document"
     },
   ];
 
@@ -36,13 +46,16 @@ export default function Projects() {
         >
           Selected Works
         </TextAnimate>
-        <div className="mt-8 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-x-8 gap-y-12">
+        <div className="mt-8 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 2xl:grid-cols-4 gap-x-8 gap-y-12">
           {projects.map((project, index) => (
             <div key={index} className="group relative">
-              <div
-                className="w-full aspect-[4/3] bg-cover bg-center border border-zinc-800 group-hover:border-white transition-colors"
-                style={{ backgroundImage: `url("${project.image}")` }}
-              />
+              <a href={project.url} target="_blank">
+                <img
+                  src={project.image}
+                  className="w-full aspect-[4/3] border border-zinc-800 group-hover:border-white transition-colors object-cover"
+                  alt={project.title || "Project Image"}
+                />
+              </a>
               <div className="mt-4">
                 <p className="text-lg font-bold text-white">{project.title}</p>
                 <p className="mt-1 text-sm text-zinc-400">

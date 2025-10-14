@@ -65,7 +65,7 @@ export default function Skills() {
   return (
     <section id="skills" className="col-span-12">
       <div className="flex flex-col md:flex-row gap-6 bg-zinc-900 border border-zinc-800 p-8 md:p-12">
-        <div className="w-2/3">
+        <div className="md:w-2/3">
           <TypingAnimation className="block font-mono text-sm uppercase tracking-[0.2em] text-zinc-400">
             // FRONT-END SKILLS
           </TypingAnimation>
@@ -88,7 +88,7 @@ export default function Skills() {
             ))}
           </div>
         </div>
-        <div className="relative h-full w-1/3 flex justify-center items-center">
+        <div className="relative h-full md:w-1/3 flex justify-center items-center">
           <IconCloud images={images} />
         </div>
       </div>

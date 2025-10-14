@@ -42,9 +42,9 @@ export default function AboutMe() {
             as="p"
             className="block mt-4 text-base text-zinc-400"
           >
-            Over the years, I’ve contributed to a variety of projects — from
+            Over the years, I’ve contributed to a variety of projects from
             sleek landing pages and e-commerce platforms to internal dashboards
-            — always focusing on performance, accessibility, and maintainable
+            always focusing on performance, accessibility, and maintainable
             code.
           </TextAnimate>
           <TextAnimate
