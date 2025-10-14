@@ -11,25 +11,25 @@ export default function Projects() {
       title: "Personal Portfolio Landing Template",
       description: "A modern and elegant landing page designed for showcasing your personal brand, skills, and projects with style.",
       image: personalortfolio,
-      url: "https://fardeeuseng.github.io/creative-portfolio-templates/personal-portfolio/document",
+      url: "https://creative-portfolio-templates-006.netlify.app/personal-portfolio/document",
     },
     {
       title: "Freelancer Showcase Landing Template",
       description: "A sleek and professional template built for freelancers, developers, and designers to highlight their work and attract clients.",
       image: freelancerShowcase,
-      url: "https://fardeeuseng.github.io/creative-portfolio-templates/freelancer-showcase/document",
+      url: "https://creative-portfolio-templates-006.netlify.app/freelancer-showcase/document",
     },
     {
       title: "SASS Landing Template",
       description: "A clean and responsive landing page built for SaaS startups to present features, pricing, and benefits effectively.",
       image: sassLading,
-      url: "https://fardeeuseng.github.io/tech-startup-templates/sass-landing/document",
+      url: "https://tech-starup-templates-006.netlify.app/sass-landing/document",
     },
     {
       title: "App Landing Template",
       description: "A dynamic and user-friendly template tailored for showcasing mobile or web applications with clarity and impact.",
       image: appLanding,
-      url: "https://fardeeuseng.github.io/tech-startup-templates/app-landing/document"
+      url: "https://tech-starup-templates-006.netlify.app/app-landing/document"
     },
   ];
 
