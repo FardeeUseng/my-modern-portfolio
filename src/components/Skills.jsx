@@ -1,71 +1,85 @@
-import { WarpBackground } from "@/components/ui/warp-background";
-import { IconCloud } from "@/components/ui/icon-cloud";
-import { TypingAnimation } from "./ui/typing-animation";
+import {
+  Accordion,
+  AccordionItem,
+  AccordionContent,
+  AccordionTrigger,
+} from "@/components/ui/accordion";
 import { TextAnimate } from "./ui/text-animate";
-import { Languages, Library, NotebookPen, LayoutDashboard } from "lucide-react";
+import { Blocks, ToolCase, Truck } from "lucide-react";
+import { TypingAnimation } from "./ui/typing-animation";
 
 export default function Skills() {
   const skills = [
     {
-      percentage: 80,
-      title: "Languages",
-      tools: "JavaScript, TypeScript, HTML",
-      icon: <Languages size={50} />,
+      key: "frontend-development",
+      title: "Frontend Development",
+      icon: <Blocks size={20} />,
+      content: (
+        <ul class="list-disc ml-16 text-base">
+          <li>
+            <b>Languages:</b> JavaScript (ES6+), TypeScript, HTML
+          </li>
+          <li>
+            <b>Frameworks & Libraries:</b> React.js, Next.js
+          </li>
+          <li>
+            <b>State Management:</b> Redux, Redux Toolkit, React Query
+          </li>
+          <li>
+            <b>UI & Styling:</b> Material-UI (MUI), Ant Design, Tailwind CSS,
+            Bootstrap, SCSS, CSS, styled-components
+          </li>
+          <li>
+            <b>Charts & Data Visualization:</b> Chart.js
+          </li>
+          <li>
+            <b>Animations:</b> Framer Motion
+          </li>
+        </ul>
+      ),
     },
     {
-      percentage: 75,
-      title: "Frameworks & Libraries",
-      tools: "ReactJs, NextJs",
-      icon: <Library size={50} />,
+      key: "api-development",
+      title: "API Development",
+      icon: <Truck size={20} />,
+      content: (
+        <ul class="list-disc ml-16 text-base">
+          <li>
+            <b>Data Fetching & API Handling:</b> Axios
+          </li>
+          <li>
+            <b>Authentication & Security:</b> NextAuth.js
+          </li>
+          <li>
+            <b>Containerization:</b> Docker
+          </li>
+        </ul>
+      ),
     },
     {
-      percentage: 80,
-      title: "State Managemnet",
-      tools: "Redux, Redux Toolkit, Zustand, React Query",
-      icon: <NotebookPen size={50} />,
-    },
-    {
-      percentage: 90,
-      title: "UI & Styling",
-      tools:
-        "MUI, Ant Design, Tailwind CSS, Bootstrap, SCSS, CSS, Styled-components",
-      icon: <LayoutDashboard size={50} />,
+      key: "tools-and-workflow",
+      title: "Tools & Workflow:",
+      icon: <ToolCase size={20} />,
+      content: (
+        <ul class="list-disc ml-16 text-base">
+          <li>
+            <b>Design & Prototyping:</b> Figma
+          </li>
+          <li>
+            <b>API Testing & Development:</b> Postman
+          </li>
+          <li>
+            <b>Version Control:</b> Git, GitHub and Gitlab
+          </li>
+        </ul>
+      ),
     },
   ];
-
-  const slugs = [
-    "html5",
-    "css",
-    "sass",
-    "typescript",
-    "javascript",
-    "react",
-    "nextdotjs",
-    "mui",
-    "antdesign",
-    "tailwindcss",
-    "bootstrap",
-    "styledcomponents",
-    "chartdotjs",
-    "reactquery",
-    "redux",
-    "docker",
-    "git",
-    "jira",
-    "github",
-    "gitlab",
-    "figma",
-    "postman",
-  ];
-
-  const images = slugs.map(
-    (slug) => `https://cdn.simpleicons.org/${slug}/${slug}`
-  );
 
   return (
     <section id="skills" className="col-span-12">
-      <div className="flex flex-col md:flex-row gap-6 bg-zinc-900 border border-zinc-800 p-8 md:p-12">
-        <div className="md:w-2/3">
+      <div className="flex flex-col gap-6 bg-zinc-900 border border-zinc-800 p-8 md:p-12">
+        <div>
           <TypingAnimation className="block font-mono text-sm uppercase tracking-[0.2em] text-zinc-400">
             // FRONT-END SKILLS
           </TypingAnimation>
@@ -76,21 +90,27 @@ export default function Skills() {
           >
             Technical Proficiencies
           </TextAnimate>
-          <div className="mt-8 grid grid-cols-2 md:grid-cols-2 gap-8">
-            {skills.map((skill, index) => (
-              <div key={index} className="text-center">
-                <div className="flex justify-center mb-4">{skill.icon}</div>
-                <p className="mt-2 text-sm font-semibold tracking-wider uppercase">
-                  {skill.title}
-                </p>
-                <p className="mt-1 text-xs text-zinc-400">{skill.tools}</p>
-              </div>
-            ))}
-          </div>
         </div>
-        <div className="relative h-full md:w-1/3 flex justify-center items-center">
-          <IconCloud images={images} />
-        </div>
+        <Accordion
+          type="multiple"
+          collapsible
+          className="w-full"
+          defaultValue="frontend-development"
+        >
+          {skills.map(({ key, icon, content, title }) => (
+            <AccordionItem key={key} value={key}>
+              <AccordionTrigger>
+                <div className="flex items-center gap-4">
+                  {icon}
+                  <h3 className="text-xl">{title}</h3>
+                </div>
+              </AccordionTrigger>
+              <AccordionContent>
+                {content}
+              </AccordionContent>
+            </AccordionItem>
+          ))}
+        </Accordion>
       </div>
     </section>
   );

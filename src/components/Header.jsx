@@ -1,7 +1,13 @@
+import {
+  Brain,
+  HouseHeart,
+  SquareUser,
+  SquareChartGantt,
+  BriefcaseBusiness,
+} from "lucide-react";
 import { cn } from "@/lib/utils";
 import { useState, useEffect } from "react";
 import { Dock, DockIcon } from "@/components/ui/dock";
-import { HouseHeart, SquareUser, Brain, SquareChartGantt } from "lucide-react";
 
 export default function Header() {
   const [activeId, setActiveId] = useState("home");
@@ -32,8 +38,12 @@ export default function Header() {
     { href: "#home", label: "Home", icon: <HouseHeart />, active: true },
     { href: "#about", label: "About", icon: <SquareUser /> },
     { href: "#skills", label: "Skills", icon: <Brain /> },
+    {
+      href: "#work-expereince",
+      label: "Work",
+      icon: <BriefcaseBusiness />,
+    },
     { href: "#projects", label: "Projects", icon: <SquareChartGantt /> },
-    // { href: "#contact", label: "Contact" },
   ];
 
   return (
@@ -54,7 +64,7 @@ export default function Header() {
               />
             </svg>
           </div>
-          <h2 className="text-2xl font-bold text-white">PORTFOLIO</h2>
+          <h2 className="text-2xl font-bold text-white">FARDEE USENG</h2>
         </div>
 
         {/* Desktop Navigation */}

@@ -23,8 +23,8 @@ export default function AboutMe() {
             as="p"
             className="block mt-6 text-base text-zinc-400"
           >
-            I'm a Front-End Developer with 3 years of experience building modern
-            web applications using React, Next.js, and TypeScript.
+            I'm a Frontend Developer with over 3 years of experience 
+            building web applications using React, Next.js, and TypeScript.
           </TextAnimate>
           <TextAnimate
             animation="fadeIn"
@@ -32,9 +32,8 @@ export default function AboutMe() {
             as="p"
             className="block mt-4 text-base text-zinc-400"
           >
-            I love blending logic and design to create intuitive, responsive,
-            and visually engaging interfaces. My goal is to make every
-            interaction smooth and meaningful for the user.
+            I'm passionate about crafting beautiful, user-friendly, and fully 
+            responsive interfaces that work seamlessly across all devices.
           </TextAnimate>
           <TextAnimate
             animation="fadeIn"
@@ -42,10 +41,9 @@ export default function AboutMe() {
             as="p"
             className="block mt-4 text-base text-zinc-400"
           >
-            Over the years, I’ve contributed to a variety of projects from
-            sleek landing pages and e-commerce platforms to internal dashboards
-            always focusing on performance, accessibility, and maintainable
-            code.
+            Throughout my career, I've worked on a wide range of projects 
+            from corporate websites and internal dashboards to fast-loading 
+            landing pages focused on delivering an exceptional user experience.
           </TextAnimate>
           <TextAnimate
             animation="fadeIn"
@@ -53,9 +51,10 @@ export default function AboutMe() {
             as="p"
             className="block mt-4 text-base text-zinc-400"
           >
-            I thrive in cross-functional teams, working closely with designers,
-            backend developers, and QA engineers to bring ideas to life. For me,
-            great products come from great collaboration.
+            I'm also skilled at collaborating with UX/UI designers, backend 
+            developers, and QA teams, with a strong focus on clear communication 
+            and aligning with team goals. I enjoy working in cross-functional 
+            teams where we can turn ideas into products that truly solve user needs.
           </TextAnimate>
         </div>
       </section>

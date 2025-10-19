@@ -2,6 +2,7 @@ import { Marquee3D } from "./Marquee3D";
 import { ShimmerButton } from "./ui/shimmer-button";
 import { TypingAnimation } from "./ui/typing-animation";
 import { TextAnimate } from "./ui/text-animate";
+import { Download }from "lucide-react";
 
 export default function Hero() {
   return (
@@ -28,27 +29,28 @@ export default function Hero() {
             high-performance interfaces that deliver seamless user experiences.
           </TextAnimate>
           <div className="mt-10 flex items-center gap-x-6 flex-wrap gap-y-4">
-            <a href="#projects">
+            <a href="/fardee-resume.pdf" target="_blank">
               <ShimmerButton
                 background="#fff"
                 shimmerColor="#000"
                 className="shadow-2xl"
                 borderRadius="0"
               >
-                <span className="text-base font-bold text-black">
-                  View My Work
+                <span className="text-base font-bold text-black mr-2">
+                  Download CV
                 </span>
+                <Download color="black" size={20} />
               </ShimmerButton>
             </a>
-            {/* <a
+            <a
               className="text-base font-semibold text-white group flex items-center gap-2"
-              href="#contact"
+              href="#projects"
             >
-              Contact Me{" "}
+              View My Projects{" "}
               <span className="transition-transform group-hover:translate-x-1">
                 →
               </span>
-            </a> */}
+            </a>
           </div>
         </div>
 

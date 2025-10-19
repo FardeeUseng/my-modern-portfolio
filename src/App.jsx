@@ -4,11 +4,13 @@ import AboutMe from "./components/AboutMe";
 import Skills from "./components/Skills";
 import Header from "./components/Header";
 import Projects from "./components/Projects";
-// import Certifications from "./components/Certifications";
-// import Contact from "./components/Contact";
+import Certifications from "./components/Educations";
+import Contact from "./components/Contact";
 import Footer from "./components/Footer";
 import Pointer from "./components/Pointer";
 import Background from "./components/Background";
+import Socials from "./components/Social";
+import WorkExperience from "./components/WorkExperience";
 
 export default function NovaPortfolio() {
   return (
@@ -34,14 +36,19 @@ export default function NovaPortfolio() {
           {/* Skills Section */}
           <Skills />
 
+          <WorkExperience />
+
+          {/* Socials Section */}
+          <Socials />
+
           {/* Projects Section */}
           <Projects />
 
           {/* Certifications Section */}
-          {/* <Certifications /> */}
+          <Certifications />
 
           {/* Contact Section */}
-          {/* <Contact /> */}
+          <Contact />
         </main>
 
         {/* Footer */}
