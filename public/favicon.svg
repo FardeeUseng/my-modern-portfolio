@@ -1,12 +1,24 @@
-            <svg
-              fill="none"
-              viewBox="0 0 48 48"
-              xmlns="http://www.w3.org/2000/svg"
-            >
-              <path
-                clipRule="evenodd"
-                d="M24 4H42V17.3333V30.6667H24V44H6V30.6667V17.3333H24V4Z"
-                fill="#FFFFFF"
-                fillRule="evenodd"
-              />
-            </svg>
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 64 64"
+  fill="none"
+>
+  <rect x="2" y="2" width="60" height="60" rx="16" fill="#111318" />
+  <rect
+    x="3"
+    y="3"
+    width="58"
+    height="58"
+    rx="15"
+    stroke="#FF8A00"
+    stroke-opacity="0.38"
+    stroke-width="2"
+  />
+  <!-- Crisp geometric "F" monogram for Fardee Useng -->
+  <path
+    d="M17 15H43V22.5H25.5V29.5H39.5V36.5H25.5V49H17V15Z"
+    fill="#F8F5F0"
+  />
+  <!-- Signature mint teal accent dot matching navbar brand -->
+  <circle cx="46" cy="45" r="5.5" fill="#2DD4BF" />
+</svg>
