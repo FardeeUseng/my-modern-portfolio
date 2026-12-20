@@ -42,7 +42,11 @@ export interface SkillCategory {
   items: SkillItem[];
 }
 
-export type ProjectPreviewKey = "aero9" | "d-campus" | "dkidhai";
+export type ProjectPreviewKey =
+  | "aero9"
+  | "d-campus"
+  | "dkidhai"
+  | "population-growth-dashboard";
 
 export interface ProjectItem {
   id: string;
@@ -60,6 +64,7 @@ export interface ProjectItem {
   thumbnailAlt: string;
   badge: string;
   liveUrl: string;
+  githubUrl?: string;
   cardAction: "live" | "modal";
 }
 

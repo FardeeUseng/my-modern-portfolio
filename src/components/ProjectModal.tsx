@@ -1,6 +1,7 @@
 import { useEffect } from "react";
 import { motion, AnimatePresence } from "motion/react";
 import { ArrowUpRight, Building2, Calendar, X } from "lucide-react";
+import { FaGithub } from "react-icons/fa6";
 
 import type { ProjectItem } from "@/types/portfolio";
 
@@ -142,24 +143,42 @@ export function ProjectModal({ project, onClose }: ProjectModalProps) {
                 ))}
               </div>
 
-              {project.liveUrl ? (
-                <a
-                  href={project.liveUrl}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className={cn(
-                    "inline-flex items-center gap-1.5 px-4 py-1.5 text-xs font-bold",
-                    "rounded-full bg-[#FF8A00] text-[#111318] transition-colors hover:bg-[#ff9c24]",
-                  )}
-                >
-                  <span>Visit Live Site</span>
-                  <ArrowUpRight className="h-3.5 w-3.5" aria-hidden="true" />
-                </a>
-              ) : (
-                <span className="font-mono text-[11px] text-slate-400">
-                  Private / Internal Enterprise System
-                </span>
-              )}
+              <div className="flex flex-wrap items-center gap-2">
+                {project.githubUrl && (
+                  <a
+                    href={project.githubUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className={cn(
+                      "inline-flex items-center gap-1.5 rounded-full border px-3.5 py-1.5 text-xs font-semibold transition-colors",
+                      "border-white/15 bg-white/5 text-[#F8F5F0] hover:border-[#2DD4BF]/60 hover:text-[#2DD4BF]",
+                    )}
+                  >
+                    <FaGithub className="h-3.5 w-3.5" aria-hidden="true" />
+                    <span>GitHub</span>
+                    <ArrowUpRight className="h-3 w-3 opacity-80" aria-hidden="true" />
+                  </a>
+                )}
+
+                {project.liveUrl ? (
+                  <a
+                    href={project.liveUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className={cn(
+                      "inline-flex items-center gap-1.5 px-4 py-1.5 text-xs font-bold",
+                      "rounded-full bg-[#FF8A00] text-[#111318] transition-colors hover:bg-[#ff9c24]",
+                    )}
+                  >
+                    <span>Visit Live Site</span>
+                    <ArrowUpRight className="h-3.5 w-3.5" aria-hidden="true" />
+                  </a>
+                ) : (
+                  <span className="font-mono text-[11px] text-slate-400">
+                    Private / Internal Enterprise System
+                  </span>
+                )}
+              </div>
             </div>
           </motion.div>
         </motion.div>

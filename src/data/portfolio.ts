@@ -316,6 +316,44 @@ export const PROJECTS: ProjectItem[] = [
   },
 ];
 
+// Additional projects revealed via the "View More Projects" toggle in ProjectsSection.
+export const MORE_PROJECTS: ProjectItem[] = [
+  {
+    id: "population-growth-dashboard",
+    number: "04",
+    title: "Population Labs — Global Population Growth Dashboard",
+    description:
+      "Interactive world population visualization dashboard powered by live World Bank data (1960–2024), featuring a 215-nation choropleth world map, animated bar chart race, comparison matrix, region filters, and bilingual (EN/TH) support.",
+    longDescription:
+      "A data visualization web application built with Next.js 15, React 19, TypeScript, D3-Geo, TopoJSON, Recharts, Ant Design, Tailwind CSS, and Zod. Visualizes live World Bank demographic data across 215 nations from 1960 to 2024 with a playable timeline scrubber, interactive choropleth map, animated bar chart race, multi-country comparison matrix, regional filtering, and EN/TH language switching.",
+    highlights: [
+      "Rendered an interactive log-scaled choropleth world map across 215 nations using D3-Geo, TopoJSON, and world-atlas.",
+      "Built an animated 1960–2024 timeline player (2x speed) with Bar Chart Race, World Map, and Comparison Matrix views via Recharts.",
+      "Added live World Bank data validation with Zod, country search, region/metric filters, and bilingual (EN/TH) UI using Next.js 15 & Ant Design.",
+    ],
+    role: "Creator & Front-End Developer",
+    period: "Live Project",
+    company: "Personal Project",
+    tags: [
+      "Next.js 15",
+      "TypeScript",
+      "D3-Geo",
+      "Recharts",
+      "Ant Design",
+      "Tailwind CSS",
+      "Zod",
+    ],
+    previewKey: "population-growth-dashboard",
+    thumbnailSrc: "/images/projects/population-growth-dashboard.jpg",
+    thumbnailAlt:
+      "Population Labs global population growth dashboard showing interactive choropleth world map, timeline player, KPIs, and top 10 countries bar chart race",
+    badge: "Live Demo",
+    liveUrl: "https://population-growth-dashboard.vercel.app",
+    githubUrl: "https://github.com/FardeeUseng/population-growth-dashboard",
+    cardAction: "live",
+  },
+];
+
 export const EXPERIENCES: ExperienceItem[] = [
   {
     id: "bitnance",
